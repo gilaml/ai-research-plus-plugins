@@ -32,7 +32,7 @@ Claude picks the right one from what you ask. You can also choose one from the `
 
 ## What it runs and sends
 
-The plugin is three sets of instructions and three reference sheets that Claude reads. It has no server, connector, script, account or API key, and it sends nothing to AI Research Plus or anyone else. The pages it builds contain no trackers, no cookies and nothing loaded from other sites, unless you ask for that.
+The plugin is three sets of instructions and three reference sheets that Claude reads. It has no server, connector, script, account or API key, and it sends nothing to AI Research Plus or anyone else. Names, phone numbers and other details you type are used only in your conversation, to write your page. The pages it builds contain no trackers, no cookies and nothing loaded from other sites, unless you ask for that.
 
 There are no affiliate links, ads or paid placements in this plugin or in the pages it builds.
 
