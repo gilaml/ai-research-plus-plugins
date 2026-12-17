@@ -54,7 +54,7 @@ Go through the checks in `references/launch-checklist.md` and fix what fails. If
 Keep this short:
 
 - one line on what you built and the main design choice
-- **To fill in:** every placeholder and photo box
+- **To fill in:** every placeholder and photo box, including those inside links, such as the number behind a call button
 - **To put it online:** the steps from `references/launch-checklist.md` that fit the hosting they have, if any
 - two specific changes worth making next
 

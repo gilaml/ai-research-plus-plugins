@@ -10,6 +10,7 @@
 
 **Phone**
 - No sideways scrolling at 360 px wide. Long words, emails and tables wrap or scroll inside their own box.
+- Every section keeps the same side margin, and no text touches the edge of the screen.
 - Text at least 16 px, buttons and links at least 44 px high, with space between them.
 - The menu opens, closes and works with the keyboard.
 - Phone numbers use `tel:` and emails use `mailto:`.
