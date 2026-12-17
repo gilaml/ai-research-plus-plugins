@@ -1,0 +1,29 @@
+{
+  "name": "airp-tool-finder",
+  "displayName": "Tool Finder: Compare Software & AI Tools",
+  "version": "1.0.0",
+  "description": "Find the right software, app or AI tool for a job. Say what you need, your budget and what you already use, and get one clear pick, with a short comparison on fit, price, limits and privacy. Also compares tools you name, suggests alternatives, and finds subscriptions you can cut.",
+  "author": {
+    "name": "AI Research Plus",
+    "email": "contact@airesearchplus.com",
+    "url": "https://www.airesearchplus.com"
+  },
+  "homepage": "https://github.com/gilaml/ai-research-plus-plugins/tree/main/plugins/tool-finder",
+  "repository": "https://github.com/gilaml/ai-research-plus-plugins",
+  "documentationUrl": "https://github.com/gilaml/ai-research-plus-plugins/blob/main/plugins/tool-finder/README.md",
+  "supportUrl": "https://github.com/gilaml/ai-research-plus-plugins/issues",
+  "privacyPolicyUrl": "https://github.com/gilaml/ai-research-plus-plugins/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": [
+    "tool finder",
+    "ai tools",
+    "software",
+    "app finder",
+    "compare software",
+    "alternatives",
+    "recommendations",
+    "subscriptions",
+    "productivity"
+  ]
+}

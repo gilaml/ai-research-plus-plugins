@@ -1,0 +1,27 @@
+{
+  "name": "ai-research-plus",
+  "owner": {
+    "name": "AI Research Plus",
+    "email": "contact@airesearchplus.com"
+  },
+  "metadata": {
+    "description": "Plugins by AI Research Plus: find the right tool, build a website, plan a project."
+  },
+  "plugins": [
+    {
+      "name": "airp-tool-finder",
+      "source": "./plugins/tool-finder",
+      "description": "Find the right software, app or AI tool for a job, compare tools and cut unused subscriptions."
+    },
+    {
+      "name": "airp-website-builder",
+      "source": "./plugins/website-builder",
+      "description": "Build a complete website or landing page as a file you own, or improve a page you already have."
+    },
+    {
+      "name": "airp-project-planner",
+      "source": "./plugins/project-planner",
+      "description": "Turn a goal into a dated plan, make checklists and procedures, and update the plan when things slip."
+    }
+  ]
+}

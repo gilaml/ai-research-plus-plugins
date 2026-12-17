@@ -1,0 +1,29 @@
+{
+  "name": "airp-website-builder",
+  "displayName": "Website Builder: Sites & Landing Pages",
+  "version": "1.0.0",
+  "description": "Build a complete website or landing page in Claude. Answer up to three quick questions and get a finished, phone-friendly page with real text, as a file you own and can put online anywhere. No coding and no extra account. Also checks and improves a page you already have.",
+  "author": {
+    "name": "AI Research Plus",
+    "email": "contact@airesearchplus.com",
+    "url": "https://www.airesearchplus.com"
+  },
+  "homepage": "https://github.com/gilaml/ai-research-plus-plugins/tree/main/plugins/website-builder",
+  "repository": "https://github.com/gilaml/ai-research-plus-plugins",
+  "documentationUrl": "https://github.com/gilaml/ai-research-plus-plugins/blob/main/plugins/website-builder/README.md",
+  "supportUrl": "https://github.com/gilaml/ai-research-plus-plugins/issues",
+  "privacyPolicyUrl": "https://github.com/gilaml/ai-research-plus-plugins/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": [
+    "website builder",
+    "landing page",
+    "create a website",
+    "website maker",
+    "web design",
+    "homepage",
+    "portfolio",
+    "small business website",
+    "html"
+  ]
+}
