@@ -1,11 +1,18 @@
 {
   "name": "airp-project-planner",
-  "displayName": "Project Planner: Plans, Timelines & Checklists",
-  "version": "1.0.1",
+  "displayName": "Project Planner: Tasks, Timeline & Checklist",
+  "version": "1.0.0",
   "description": "Turn a goal into a project plan you can start today: milestones, tasks with owners, dates worked back from your deadline, risks and a first-week list. Also makes checklists and step-by-step procedures (SOPs), and updates the plan when things slip, with a short status report to send.",
   "author": {
-    "name": "AI Research Plus"
+    "name": "AI Research Plus",
+    "email": "contact@airesearchplus.com",
+    "url": "https://www.airesearchplus.com"
   },
+  "homepage": "https://github.com/gilaml/ai-research-plus-plugins/tree/main/plugins/project-planner",
+  "repository": "https://github.com/gilaml/ai-research-plus-plugins",
+  "documentationUrl": "https://github.com/gilaml/ai-research-plus-plugins/blob/main/plugins/project-planner/README.md",
+  "supportUrl": "https://github.com/gilaml/ai-research-plus-plugins/issues",
+  "privacyPolicyUrl": "https://github.com/gilaml/ai-research-plus-plugins/blob/main/PRIVACY.md",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [

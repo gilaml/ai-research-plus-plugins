@@ -1,10 +1,12 @@
 {
   "name": "airp-website-builder",
   "displayName": "Website Builder: Sites & Landing Pages",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Build a complete website or landing page in Claude. Answer up to three quick questions and get a finished, phone-friendly page with real text, as a file you own and can put online anywhere. No coding and no extra account. Also checks and improves a page you already have.",
   "author": {
-    "name": "AI Research Plus"
+    "name": "AI Research Plus",
+    "email": "contact@airesearchplus.com",
+    "url": "https://www.airesearchplus.com"
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
