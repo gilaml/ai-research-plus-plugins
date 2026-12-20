@@ -38,7 +38,7 @@ Make one HTML file with its CSS inside, and JavaScript only where it does someth
 - **Structure:** one `h1`, headings in order, real `header`, `nav`, `main` and `footer`, and real links and buttons.
 - **Phone first:** no sideways scrolling at 360 px wide, text of at least 16 px, tap targets at least 44 px high, phone numbers that dial when tapped.
 - **Easy to read:** text contrast of at least 4.5 to 1, lines of 45 to 75 characters, a visible focus outline, `alt` text on pictures, and no motion for people who turned motion off.
-- **Easy to find:** a page title with the name and what it does, a one-sentence description, a title and description for sharing, the right `lang`, and `dir="rtl"` for Hebrew or Arabic.
+- **Easy to find:** a page title with the name and what it does, a one-sentence description, a title and description for sharing, a small tab icon drawn inline (their logo, or their initial in the brand color), the right `lang`, and `dir="rtl"` for Hebrew or Arabic.
 - **Pictures:** use theirs. Without any, design with type, color, shapes and simple inline SVG, or leave a labelled box that says which photo to take. Don't load pictures from other people's sites.
 - **Forms:** a page on its own can't receive messages. Use an email or phone link, or a form with a clearly marked place for the address of their form service, and tell them.
 - **Nothing hidden:** no trackers, no cookies, and nothing loaded from outside unless they ask for it.

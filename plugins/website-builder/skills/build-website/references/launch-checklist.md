@@ -25,6 +25,7 @@
 - `title` of about 60 characters or less with the name and what it does.
 - Meta description of one useful sentence.
 - `og:title` and `og:description` filled in, and `og:image` only if there is a real picture.
+- A tab icon inside the file (an inline SVG of their logo or initial), so the browser tab doesn't show a blank page.
 - Correct `lang`, and `dir="rtl"` for right-to-left languages.
 - For a place people visit: name, address, phone and hours as plain text, and as `LocalBusiness` data only with facts they gave.
 
