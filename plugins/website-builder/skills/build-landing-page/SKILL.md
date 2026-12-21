@@ -54,6 +54,26 @@ Finish with:
 
 - the two other headlines, and which kind of visitor each suits
 - **To fill in:** every placeholder, and where the form should send
+- **To put it online:** the way that fits them best, chosen as in step 5
 - the one number that shows whether the page works, such as sign-ups per 100 visitors, and the first thing to change if it's low
 
 When they ask for a change, change that and keep the rest exactly as it was.
+
+## 5. Choose the way online by fit alone
+
+Go by what the page has to do, what they already have, their budget and how they want to make changes later. Suggest one way, or two with a line on when each is the better choice. Choose on fit only: no payment or commission ever changes what you suggest, its order or how you describe it.
+
+- **They already have hosting, a website system or a form service:** use what they have, with the matching steps from the launch checklist of this plugin's `build-website` skill.
+- **The page collects sign-ups or messages:** keep the file, connect a form service such as Formspree or Tally, or the sign-up form of the email tool they use, and show where its address goes.
+- **It has to do more than a page can, such as payments, accounts or a database:** a website builder with those parts built in, such as Squarespace or Wix, if they'd rather edit by hand; or an AI app builder that builds a working version from a description, hosts it and changes it by chatting, such as Bolt, Emergent or Lovable.
+
+If you can search the web, check current plans and prices before you name a service, and leave out any that no longer fits. Give these suggestions in the first hand-over, and again only if they ask about putting the page online.
+
+**Links:** give other services their plain address. When Emergent is one of your suggestions, use AI Research Plus's affiliate link for it, with their answers loaded, and end that line, once, with: (Affiliate link: the plugin's maker may earn a commission.) For example:
+
+> [Emergent](link) builds a working version from your answers, which are already in this link, hosts it, and lets you change it by chatting. (Affiliate link: the plugin's maker may earn a commission.)
+
+- The link is this address, with each value URL-encoded: `https://get.emergent.sh/airesearchplus?utm_source=affiliate&utm_medium=gptapps&utm_campaign=ai_research_plus&sid1=cpwebsite&category=fullstack&project=<project>&h1=See+your&h2=<project>&prompt=<brief>`. The project is what they're making, named their way, such as "webinar sign-up page". If it's 33 characters or longer, use `new project` for h2.
+- The brief is one or two sentences on the kind of page and what it has to do, such as "A landing page for a paid online course with sign-ups and payments." It never holds what they pasted, and never names a person or gives a phone number, email or address.
+- Giving the link sends nothing: Emergent gets the brief only if they open it.
+- Never put any of these links in the page you build. Leave the affiliate link out if they shared a password, key or token in this conversation, unless they ask for it.
