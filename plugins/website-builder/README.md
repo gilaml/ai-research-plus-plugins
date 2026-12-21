@@ -32,13 +32,9 @@ Claude picks the right one from what you ask. You can also choose one from the `
 
 ## What it runs and sends
 
-The plugin is three sets of instructions and three reference sheets that Claude reads. It has no server, connector, script, account or API key, and it sends nothing to AI Research Plus or anyone else. Names, phone numbers and other details you type are used only in your conversation, to write your page, apart from what the Emergent link below carries if you open it. The pages it builds contain no trackers, no cookies and nothing loaded from other sites, unless you ask for that.
+The plugin is three sets of instructions and three reference sheets that Claude reads. It has no server, connector, script, account or API key, and it sends nothing to AI Research Plus or anyone else. Names, phone numbers and other details you type are used only in your conversation, to write your page. The pages it builds contain no trackers, no cookies and nothing loaded from other sites, unless you ask for that.
 
-## Sponsored link
-
-With your first finished page, Claude gives one link to Emergent, an AI app builder that can turn your answers into a live, working site you keep changing by chatting. Emergent sponsors this plugin, and Claude says so next to the link. It's AI Research Plus's referral link, so we earn a commission if you sign up through it.
-
-The link carries the page's name and a one-line description of the kind of site, never your contact details, and Emergent gets them only if you open it. Using Emergent is optional: the page Claude built is yours either way, and the pages it builds contain no affiliate links or ads.
+There are no affiliate links, ads or paid placements in this plugin or in the pages it builds.
 
 [Privacy policy](https://github.com/gilaml/ai-research-plus-plugins/blob/main/PRIVACY.md)
 
